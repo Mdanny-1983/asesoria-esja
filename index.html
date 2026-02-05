@@ -1,0 +1,66 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asesoría ESJA 13 | Analizador Normativo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <header class="main-header">
+    <div class="header-overlay">
+        <div class="header-content">
+            <div class="logo-container">
+                <img src="logo.png" alt="Logo" class="school-logo">
+                </div>
+            <div class="title-group">
+                <h1>ESJA N° 13</h1>
+                <p class="subtitle">Asesoría Pedagógica | Sistema de Auditoría</p>
+                <div class="normativa-badges">
+                    <span class="badge">Res. 4000/11</span>
+                    <span class="badge">Res. 1582/11</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+    <main class="container">
+        <section class="tool-card ai-validator">
+            <h2>🤖 Auditoría Pedagógica Personalizada</h2>
+            
+            <div class="docente-info">
+    <input type="text" id="docenteNombre" placeholder="Nombre">
+    <input type="text" id="docenteApellido" placeholder="Apellido">
+    <input type="text" id="espacioCurricular" placeholder="Materia">
+</div> <div class="drop-zone" id="uploadZone">
+                <p id="uploadText">Subí tu planificación aquí</p>
+                <input type="file" id="fileInput" style="display: none;" accept=".pdf,.doc,.docx,.txt">
+            </div>
+
+            <div id="reporteFinal" class="reporte-contenedor" style="display:none; margin-top: 20px;">
+                <div class="header-reporte" style="background: #f0f4f9; padding: 15px; border-radius: 8px; border-left: 5px solid #1a4a8e;">
+                    <h3>Informe para: <span id="resNombre" style="color:#1a4a8e;"></span></h3>
+                    <p>Materia: <span id="resMateria" style="font-weight:bold;"></span></p>
+                    <p id="fileNameDisplay" style="font-size: 0.8rem; color: #666;"></p>
+                </div>
+                
+                <div id="detalleFeedback"></div>
+                
+                <button onclick="window.print()" class="btn-print" style="margin-top:20px; padding: 10px 20px; background: #d32f2f; color:white; border:none; border-radius:5px; cursor:pointer;">
+                    🖨️ Imprimir Devolución
+                </button>
+            </div>
+        </section>
+
+        <section class="download-grid">
+            <a href="resol4000-11.pdf" class="btn-download prioritary" download>⭐ Descargar: Res. 4000/11</a>
+            <a href="resol1582-11.pdf" class="btn-download" download>Descargar Res. 1582/11</a>
+        </section>
+    </main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.4.120/pdf.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
